@@ -10,7 +10,7 @@ pipeline {
     }
 
     environment {
-        DOCKER_IMAGE = "todo_app_final:latest"
+        DOCKER_IMAGE = "chandan6/todo_app_final:latest"
         AWS_REGION = "ap-south-1"
         CLUSTER_NAME = "todo-cluster"
     }
